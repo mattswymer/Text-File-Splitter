@@ -307,8 +307,8 @@ function splitByCharacters(text, allocations) {
 function splitByWords(text, allocations) {
   const splitPoints = getCumulativeBoundaries(countWords(text), allocations).slice(0, -1);
   const parts = [];
-  const wordPattern = /\\S+/gu;
-  const whitespacePattern = /\\s+/uy;
+  const wordPattern = /\S+/gu;
+  const whitespacePattern = /\s+/uy;
   let wordsSeen = 0;
   let textOffset = 0;
   let partStart = 0;
